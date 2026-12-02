@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.coverage
+.pytest_cache/
+.ruff_cache/
+
+# Environment
+.env
+.env.*
+
+# MLflow generated files
+mlartifacts/
+mlflow.db
+
+# Generated model and data
+models/
+data/processed/
+reports/figures/
+
+# IDE
+.vscode/
+.idea/
